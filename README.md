@@ -16,6 +16,21 @@
 ## What is Bugcrowd University?
 Bugcrowd University is a free and open source project to help level-up our security researchers. It includes content modules to help our researchers find the most critical and prevalent bugs that impact our customers. Each module will have slide content, videos, and labs for researchers to master the art of bug hunting. As time goes on we hope the community will help us curate BCU and create a new standard for security testing training!
 
+## Getting Started
+
+To get started with Bugcrowd University, browse the [Modules](#modules) section below. Each module consists of:
+- **Slides**: PDF presentations covering the core concepts.
+- **Videos**: Recorded lectures and demonstrations.
+- **Lab Guides**: (Where applicable) Instructions for hands-on practice.
+
+Simply click the links in the table to access the materials.
+
+**Note:** This repository consists of educational materials (PDFs and Markdown). There is currently no source code to install or run.
+
+## Future Plans
+
+We have exciting plans for the future of Bugcrowd University, including interactive labs and more advanced modules. Check out our [Future Plan](FUTURE_PLAN.md) document for more details on Phase 2.
+
 # Modules
 
 |Module|Slides|Video|Lab Guide|Authors|
